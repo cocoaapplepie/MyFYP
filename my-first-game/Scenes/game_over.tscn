@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://fd63hlk6myck"]
+
+[ext_resource type="Script" uid="uid://df5tpj4rfpf7p" path="res://Scripts/game_over.gd" id="1_ojehl"]
+
+[node name="GameOver" type="Control" unique_id=645036675]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ojehl")
+
+[node name="Dim" type="ColorRect" parent="." unique_id=741218505]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.47058824)
+
+[node name="Center" type="CenterContainer" parent="." unique_id=1284317308]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Center" unique_id=2057381801]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Center/VBoxContainer" unique_id=772424540]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "目前内容已体验完，剩下内容正在开发中……"
+
+[node name="RetryButton" type="Button" parent="Center/VBoxContainer" unique_id=1530063231]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "重试本章/Retry"
+
+[node name="TitleButton" type="Button" parent="Center/VBoxContainer" unique_id=111516167]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "返回标题/Back to title"
